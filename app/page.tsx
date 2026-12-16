@@ -1,19 +1,32 @@
-import Navbar from "@/components/Navbar";
-import Hero from "@/components/Hero";
-import Skills from "@/components/Skills";
-import Experience from "@/components/Experience";
-import Education from "@/components/Education";
-import Contact from "@/components/Contact";
+import Footer from "@/components/layout/Footer";
+import Header from "@/components/layout/Header";
+import About from "@/components/sections/About";
+import AiEngineering from "@/components/sections/AiEngineering";
+import Contact from "@/components/sections/Contact";
+import Education from "@/components/sections/Education";
+import Experience from "@/components/sections/Experience";
+import Hero from "@/components/sections/Hero";
+import Projects from "@/components/sections/Projects";
+import Skills from "@/components/sections/Skills";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-white">
-      <Navbar />
-      <Hero />
-      <Skills />
-      <Experience />
-      <Education />
-      <Contact />
-    </main>
+    <>
+      <a className="evitement" href="#contenu">
+        Aller au contenu
+      </a>
+      <Header />
+      <main id="contenu">
+        <Hero />
+        <About />
+        <Skills />
+        <Projects />
+        <AiEngineering />
+        <Experience />
+        <Education />
+        <Contact />
+      </main>
+      <Footer />
+    </>
   );
 }
